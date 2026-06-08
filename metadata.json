@@ -1,0 +1,6 @@
+{
+  "name": "CMS Websource",
+  "description": "Легковесная коммерческая система управления контентом на чистом PHP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
